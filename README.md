@@ -7,4 +7,3 @@ Funcionalidades
 - Página inicial com informações da clínica
 - Seção de serviços oferecidos
 - Formulário de contato
-- Layout responsivo para dispositivos móveis
